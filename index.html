@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>AFTERIMAGE — a memory puzzle</title>
+  <meta name="description" content="A pattern flashes. Then it is gone. Ghosts remain — some true, some lying. Click the mark that did not belong." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="frame">
+    <header>
+      <div class="brand">AFTERIMAGE</div>
+      <div id="hud" hidden>
+        <span id="score">0</span>
+        <span id="combo">0</span>
+        <span id="lives" aria-label="lives"></span>
+        <span id="level">1</span>
+      </div>
+    </header>
+    <canvas id="c" width="720" height="720" tabindex="0" role="application" aria-label="Afterimage playfield. Watch the flash, then click the odd mark."></canvas>
+    <p id="hint" class="hint">Watch the flash. Then click the mark that did not belong. Arrow keys move, Enter confirms.</p>
+    <section id="overlay" class="overlay">
+      <h1>AFTERIMAGE</h1>
+      <p>A pattern flashes. Then it is gone. Ghosts remain — some true, some lying. Click the mark that did not belong.</p>
+      <p class="fine">Trust the flash, not the ghost. Mouse, tap, or keyboard. No download required.</p>
+      <div class="actions">
+        <button id="start" type="button">Play</button>
+        <button id="how" type="button" class="ghost">How to play</button>
+      </div>
+    </section>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

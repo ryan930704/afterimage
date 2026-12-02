@@ -1,0 +1,31 @@
+﻿:root { color-scheme: dark; --bg:#07080c; --ink:#eef2ff; --dim:#8b93ad; --accent:#7ee0ff; --warn:#ff8b8b; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font-family: "Avenir Next", "Segoe UI", sans-serif; }
+#frame { min-height: 100%; display: flex; flex-direction: column; align-items: center; padding: 1.1rem 1rem 2rem; }
+header { width: min(720px, 100%); display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.6rem; gap: 1rem; }
+.brand { letter-spacing: 0.28em; font-size: 0.78rem; color: var(--accent); }
+#hud { display: flex; flex-wrap: wrap; gap: 0.85rem 1.1rem; font-variant-numeric: tabular-nums; font-size: 0.95rem; }
+#hud span::before { color: var(--dim); font-size: 0.68rem; letter-spacing: 0.08em; margin-right: 0.35rem; text-transform: uppercase; }
+#score::before { content: "Score"; }
+#combo::before { content: "Chain"; }
+#lives::before { content: "Lives"; }
+#level::before { content: "Round"; }
+canvas { width: min(720px, 100vw - 2rem); height: auto; background: #0b0d14; border: 1px solid #1c2233; border-radius: 8px; touch-action: none; cursor: pointer; outline: none; }
+canvas:focus { border-color: #3a4a66; }
+.hint { width: min(720px, 100%); color: var(--dim); font-size: 0.86rem; margin: 0.7rem 0 0; line-height: 1.4; }
+.overlay {
+  position: fixed; inset: 0; display: grid; place-content: center; text-align: center;
+  background: rgba(7,8,12,0.9); padding: 2rem;
+}
+.overlay[hidden] { display: none; }
+h1 { font-weight: 500; letter-spacing: 0.22em; font-size: clamp(1.6rem, 6vw, 3rem); margin: 0 0 0.8rem; }
+.overlay p { max-width: 28rem; margin: 0 auto 0.7rem; color: #c9d0e8; line-height: 1.45; }
+.fine { color: var(--dim) !important; font-size: 0.86rem; }
+.actions { display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; }
+button {
+  margin-top: 0.8rem; background: transparent; color: var(--ink);
+  border: 1px solid var(--accent); border-radius: 999px; padding: 0.6rem 1.4rem;
+  letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; font: inherit;
+}
+button:hover { background: rgba(126,224,255,0.12); }
+button.ghost { border-color: #3a4a66; color: #c9d0e8; }
